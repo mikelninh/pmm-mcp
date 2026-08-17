@@ -1,0 +1,36 @@
+{
+  "date": "2026-08-13",
+  "findings": 8,
+  "total_amount_eur": "3550000000",
+  "total_amount_note": "Konservative Untergrenze direkt bezifferter Fehlallokation/Wirkungsverlust (855M + 35M + 20M + 2.4Mrd + 240M). Nicht enthalten: Schulden- und Zinsprojektionen (Fund 7: >800 Mrd neue Schulden, 66,5 Mrd Zinsen 2029) sowie zweistellige Milliarden Steuerausfall (Fund 8).",
+  "highlights": [
+    "Bemerkungen 2025: Bundesrechnungshof wirft Regierung Verschwendung vor (10.12.2025).",
+    "Moselschleusen-Ausbau 855 Mio. EUR laut BRH unnoetig/wirtschaftlich nicht vertretbar.",
+    "17.000 Zoll-Smartphones fuer 35 Mio. EUR unbrauchbar, schon ersetzt.",
+    "Bundeshaushalt 2026: 520,5 Mrd. EUR Ausgaben, 174,3 Mrd. EUR neue Schulden; Verteidigung +32 %.",
+    "BWV (20.04.2026): Zinsausgaben 2029 bei 66,5 Mrd. EUR (11,6 % des Haushalts); neue Schulden 2025-2029 > 800 Mrd. EUR.",
+    "Bahnhofssanierung: nur 84 Mio. von 600 Mio. EUR abgeflossen (Vollzugsluecke ~240 Mio. EUR).",
+    "Steuerbetrug Bargeld-Sektoren: dem Fiskus entgehen zweistellige Milliarden EUR jaehrlich."
+  ],
+  "sources": [
+    "https://www.tagesschau.de/wirtschaft/bundesrechnungshof-vorwuerfe-100.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/bemerkungen-2025/kurzmeldung.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Pressemitteilungen/DE/2026/bwv_eckwerte.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/einzelplananalyse_2026/epa-2026-kurzmeldung.html",
+    "https://logistik-heute.de/news/steuergelder-bundesrechnungshof-ruegt-verkehrsministerium-211777.html",
+    "https://www.tagesschau.de/inland/innenpolitik/haushalt-2026-100.html",
+    "https://www.bundesfinanzministerium.de/Content/DE/Pressemitteilungen/Finanzpolitik/2025/07/2025-07-30-regierungsentwurf-bundeshaushalt-2026.html",
+    "https://www.heise.de/news/Rechnungshof-Kritik-35-Millionen-Euro-fuer-kaum-genutzte-Smartphones-beim-Zoll-11111944.html"
+  ],
+  "actions_taken": [
+    "fresh clone of mikelninh/pmm-mcp",
+    "created branch agent/money-flow-2026-08-13",
+    "researched Bundesrechnungshof Bemerkungen 2025, BWV-Stellungnahme 2026, Bundeshaushalt 2026",
+    "wrote agent-digests/money-flow-2026-08-13.md (8 bilingual findings + pmm-mcp tool mapping)",
+    "wrote agent-logs/money-flow-2026-08-13.json",
+    "committed and pushed branch",
+    "opened PR for human review (no merge)"
+  ],
+  "repo": "pmm-mcp",
+  "branch": "agent/money-flow-2026-08-13"
+}
