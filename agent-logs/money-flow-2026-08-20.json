@@ -1,0 +1,36 @@
+{
+  "date": "2026-08-20",
+  "repo": "pmm-mcp",
+  "branch": "agent/money-flow-2026-08-20",
+  "findings": 6,
+  "total_amount_eur": "3.73 Mrd EUR (konkrete Fehlverwendungen laut Bemerkungen 2025: 35 Mio + 20 Mio + 855 Mio + 2.400 Mio + 120 Mio + 300 Mio); zzgl. 850 Mrd EUR geplante Neuverschuldung 2025-2029",
+  "highlights": [
+    "BRH: Bund lebt 'strukturell uber seine Verhaltnisse' — 850 Mrd EUR neue Schulden 2025-2029, Zinsquote 2029 ~12% (>66 Mrd EUR).",
+    "Moselschleusen-Ausbau (BMV): 855 Mio EUR laut BRH weder notwendig noch wirtschaftlich.",
+    "BMF: 17.000 unbrauchbare Zoll-Smartphones, 35 Mio EUR Fehlinvestition.",
+    "Bundeswehr: Fregatten-Unterbringung >=20 Mio EUR zu teuer, keine Ausschreibung.",
+    "Handwerker-Steuerermassigung: 2,4 Mrd EUR unwirksame Subvention (2024).",
+    "EUKI 120 Mio EUR + Luftfahrtforschung 300 Mio EUR/Jahr: kaum wirksam (BMFTR)."
+  ],
+  "sources": [
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/einzelplananalyse_2026/epa-2026-kurzmeldung.html",
+    "https://www.tagesschau.de/inland/innenpolitik/bundesrechnungshof-gutachten-etat-2026-100.html",
+    "https://www.tagesschau.de/inland/innenpolitik/haushalt-2027-ueberblick-100.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/bemerkungen-2025/kurzmeldung.html",
+    "https://www.tagesschau.de/wirtschaft/bundesrechnungshof-vorwuerfe-100.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/09-volltext.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/03-volltext.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/13-volltext.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/22-volltext.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/05-volltext.html"
+  ],
+  "actions_taken": [
+    "fresh clone of mikelninh/pmm-mcp",
+    "created branch agent/money-flow-2026-08-20",
+    "researched BRH Bemerkungen 2025 + Einzelplananalyse 2026 + Bundeshaushalt 2026/2027 news",
+    "wrote agent-digests/money-flow-2026-08-20.md (6 bilingual findings + pmm-mcp tool mapping)",
+    "wrote agent-logs/money-flow-2026-08-20.json",
+    "committed and pushed branch",
+    "opened PR against main (human review only, not merged)"
+  ]
+}
