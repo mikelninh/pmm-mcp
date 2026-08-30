@@ -1,0 +1,40 @@
+{
+  "date": "2026-08-30",
+  "findings": 11,
+  "total_amount_eur": "174.3 Mrd EUR neue Schulden 2026; 850 Mrd EUR neue Schulden 2025-2029; identifizierte Fehl-/Verschwendungsbetrage kumuliert >5 Mrd EUR (855 Mio + 35 Mio + 20 Mio + 2,4 Mrd + 120 Mio + 300 Mio/Jahr + 1,3 Mrd)",
+  "highlights": [
+    "Bundeshaushalt 2026: 174,3 Mrd EUR neue Schulden bei 520,5 Mrd EUR Ausgaben (fast jeder 3. Euro kreditfinanziert)",
+    "2025-2029: 850 Mrd EUR neue Schulden geplant; Bundesschuld steigt auf 2,7 Billionen EUR; Zinsen 2029 >66 Mrd EUR (~12%)",
+    "BRH Bemerkungen 2025: 855 Mio EUR Moselschleusen unnoetig, 35 Mio EUR unbrauchbare Zoll-Smartphones, 2,4 Mrd EUR unwirksame Handwerker-Steuerermassigung",
+    "BRH Ergaenzungsband 2026 (11.05.2026): 6 weitere Pruefungsergebnisse (Bundespolizei, DRV, BA-IT, BWK-WLAN, KapESt, Nr.27)"
+  ],
+  "sources": [
+    "https://www.tagesschau.de/inland/innenpolitik/haushalt-2026-100.html",
+    "https://www.tagesschau.de/inland/innenpolitik/bundesrechnungshof-gutachten-etat-2026-100.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/einzelplananalyse_2026/epa-2026-kurzmeldung.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/bemerkungen-2025/kurzmeldung.html",
+    "https://www.tagesschau.de/wirtschaft/bundesrechnungshof-vorwuerfe-100.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/09-volltext.html?nn=23102",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/03-volltext.html?nn=23102",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/13-volltext.html?nn=23102",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/22-volltext.html?nn=23102",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/05-volltext.html?nn=23102",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/04-volltext.html?nn=23102",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/16-volltext.html?nn=23102",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2025/hauptband-2025/14-volltext.html?nn=23102",
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2026/ergaenzungsband-2025/kurzmeldung.html",
+    "https://www.bundestag.de/presse/hib/kurzmeldungen-1175054",
+    "https://www.bundesrechnungshof.de/SharedDocs/Downloads/DE/Berichte/2026/ergaenzungsband-2025/ergaenzungsband-volltext.pdf?__blob=publicationFile&v=2"
+  ],
+  "actions_taken": [
+    "cloned mikelninh/pmm-mcp to temp dir",
+    "created branch agent/money-flow-2026-08-30",
+    "researched BRH Bemerkungen 2025, Einzelplananalyse 2026, Ergaenzungsband 2026, Bundeshaushalt 2026",
+    "wrote agent-digests/money-flow-2026-08-30.md (11 bilingual findings)",
+    "wrote agent-logs/money-flow-2026-08-30.json",
+    "committed and pushed branch",
+    "opened PR against main (no self-merge)"
+  ],
+  "repo": "pmm-mcp",
+  "branch": "agent/money-flow-2026-08-30"
+}
