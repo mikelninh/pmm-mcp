@@ -1,0 +1,33 @@
+{
+  "date": "2026-08-31",
+  "findings": 3,
+  "total_amount_eur": "43.61bn interest 2027 (+9.96bn vs 2026); 118.73bn net new borrowing 2027; 21bn subsidy revenue loss 2026 vs 3bn planned cuts",
+  "highlights": [
+    "Bundeshaushalt 2027: Einzelplan 32 (Bundesschuld) 43,61 Mrd. EUR, davon 41,77 Mrd. EUR Schuldendienst; Zinsen steigen bis 2030 auf 80,7 Mrd. EUR",
+    "Bundesrechnungshof: Bund finanziert 2026 fast jeden dritten Euro auf Pump (Ausgaben ~520 Mrd. EUR) - 'lebt ueber seine Verhaeltnisse'",
+    "Subventionen: ~21 Mrd. EUR Mindereinnahmen 2026, aber nur knapp 3 Mrd. EUR Subventionsabbau 2027 - Luecke ca. 18 Mrd. EUR"
+  ],
+  "sources": [
+    "https://www.bundestag.de/presse/hib/kurzmeldungen-1205514",
+    "https://dserver.bundestag.de/btd/21/073/2107300.pdf",
+    "https://dserver.bundestag.de/btd/21/073/2107301.pdf",
+    "https://www.tagesschau.de/inland/innenpolitik/bundesrechnungshof-gutachten-etat-2026-100.html",
+    "https://www.zeit.de/politik/deutschland/2026-07/bundeshaushalt-2027-lars-klingbeil-regierungsentwurf-neuverschuldung-investitionen",
+    "https://table.media/berlin/news/subventionen-deutliche-kritik-des-bundesrechnungshofes",
+    "https://www.bundesregierung.de/breg-de/aktuelles/bundeshaushalt-2027-beschlossen-2446026",
+    "https://www.bundesrechnungshof.de"
+  ],
+  "actions_taken": [
+    "targeted web research: Bundesrechnungshof, Bundeshaushalt 2027, Subventionen",
+    "wrote bilingual digest agent-digests/money-flow-2026-08-31.md",
+    "wrote log agent-logs/money-flow-2026-08-31.json",
+    "committed and pushed branch, opened PR for human review (no merge)"
+  ],
+  "tool_notes": [
+    "get_budget: Einzelplan 32 separat ausweisen; Kreditfinanzierungsquote als Feld",
+    "anomaly heuristic: Einzelplan-Wachstum > 25 % YoY flaggen (EP 32: +29,6 %)",
+    "neue Datenquelle: Subventionsbericht neben Haushaltsplan"
+  ],
+  "repo": "pmm-mcp",
+  "branch": "agent/money-flow-2026-08-31"
+}
