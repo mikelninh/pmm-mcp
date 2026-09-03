@@ -1,0 +1,90 @@
+{
+  "date": "2026-09-03",
+  "findings": 5,
+  "total_amount_eur": "630000000000",
+  "highlights": [
+    {
+      "id": 1,
+      "headline_de": "Bundeshaushalt 2026: Knapp jeder dritte Euro auf Pump",
+      "headline_en": "Nearly every third euro in 2026 budget financed by debt",
+      "money_eur": "174000000000",
+      "ministry": "BMF (Finanzministerium), Bundesminister Klingbeil (SPD)",
+      "what": "Bundesrechnungshof warnt: Kabinett plant 630 Milliarden Euro Gesamtausgaben (inkl. Sondervermoegen) — davon ca. 174 Mrd. EUR kreditfinanziert (ca. 33 Prozent). Neuverschuldung 2025 bis 2029: mehr als 800 bis 850 Mrd. EUR. Gesamtverschuldung bis 2029: 2,7 Bio. EUR.",
+      "why": "Jeder Euro Schuld muss mit Zinsen bedient werden — schraenkt Spielraum fuer Bildung, Gesundheit, Infrastruktur, Verteidigung ein. BRH warnt vor gefaehrlicher Verschuldungsdynamik.",
+      "source_url": "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/einzelplananalyse_2026/epa-2026-kurzmeldung.html"
+    },
+    {
+      "id": 2,
+      "headline_de": "Zinsausgaben explodieren: 30 auf 66 Mrd. EUR bis 2029",
+      "headline_en": "Interest payments spike: from 30 to 66 billion EUR by 2029",
+      "money_eur": "66000000000",
+      "ministry": "BMF / Bundesschuld (Einzelplan 32)",
+      "what": "Zinsausgaben steigen von 30,24 Mrd. EUR (2025) auf voraussichtlich mehr als 66 Mrd. EUR (2029) — mehr als Verdopplung. Das entspricht mehr als die jaehrlichen Ausgaben des Umweltministeriums oder des Bundesrats.",
+      "why": "Zinsen sind Ausgaben ohne Gegenleistung. Der BRH warnt: in der mittleren Frist wird ein ganz erheblicher Anteil des Haushalts fuer Zinslasten gebunden sein.",
+      "source_url": "https://www.zeit.de/wirtschaft/2026-04/bundesrechnungshof-schulden-kay-scheller-bundeshaushalt"
+    },
+    {
+      "id": 3,
+      "headline_de": "Strukturelle Schieflage: Personal steigt, Investitionen sinken",
+      "headline_en": "Structural imbalance: personnel costs rise, investment share falls",
+      "money_eur": "58300000000",
+      "ministry": "Alle Ressorts betroffen — insbesondere BMAS, BMI, BMVg",
+      "what": "BRH stellt fest: in nahezu allen Ressorts steigen Personalausgaben, waehrend Investitionen (2026: 58,3 Mrd. EUR) im Vergleich zu 2025 ruecklaeftig sind. Das waechst die strukturelle Schieflage: laufende Ausgaben steigen, zukunftsorientierte Investitionen verlieren an Gewicht.",
+      "why": "Wenn der Staat mehr fuer heute zahlt und weniger in die Zukunft investiert, wird das Land auf Dauer aermer. BRH fordert: Vorrang von Investitionen gegenuber konsumtiven Ausgaben.",
+      "source_url": "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/einzelplananalyse_2026/epa-2026-kurzmeldung.html"
+    },
+    {
+      "id": 4,
+      "headline_de": "Sondervermoegen laufen neben dem Haushalt: 300 Mrd. EUR ausser Kontrolle",
+      "headline_en": "Special funds run parallel to budget: 300 billion EUR outside core control",
+      "money_eur": "300000000000",
+      "ministry": "BMVg (Verteidigung — Einzelplan 14), BMWK (Wirtschaft — Einzelplan 09)",
+      "what": "BRH kritisiert: 200-Milliarden-Paket (Mobilisierung) und Verteidigungs-Sondervermoegen (100 Mrd. EUR) entstehen als separate Haushaltskanaele — ohne gleiche demokratische Kontrolle wie im Kernhaushalt. 2024 hieß es schon: Kritik ohne Konsequenz.",
+      "why": "Milliardenparallele Haushaltskanaele machen es Bürgern schwerer, zu verfolgen, wo ihr Geld wirklich hingezielt wird. Transparenz und parlamentarische Kontrolle leiden.",
+      "source_url": "https://www.tagesschau.de/inland/innenpolitik/bundesrechnungshof-abwehrschirm-103.html"
+    },
+    {
+      "id": 5,
+      "headline_de": "Luecke 2027 schon jetzt offen: 34-Milliarden-Mangel geplant",
+      "headline_en": "2027 shortfall already known: 34-billion-euro hole planned",
+      "money_eur": "34000000000",
+      "ministry": "Alle Ministerien — Schwesterparteien SPD/Union sorgen sich",
+      "what": "Tagesschau berichtet: Union und SPD haben bereits 2025 grosse Sorgen fuer 2027 — in der Planung klafft eine Luecke von rund 34 Mrd. EUR. Klingbeil hat alle Ministerien zum Sparen aufgerufen.",
+      "why": "Wenn schon im Voraus eine Milliardenluecke fuer 2027 offen ist, deutet dies darauf hin, dass der Haushalt 2026 weiter auf Krediten aufbaut und die strukturelle Problematik ungeloest bleibt.",
+      "source_url": "https://www.tagesschau.de/inland/innenpolitik/bundesrechnungshof-gutachten-etat-2026-100.html"
+    }
+  ],
+  "sources": [
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/einzelplananalyse_2026/epa-2026-kurzmeldung.html",
+    "https://www.zeit.de/wirtschaft/2026-04/bundesrechnungshof-schulden-kay-scheller-bundeshaushalt",
+    "https://www.br.de/nachrichten/deutschland-welt/bundesrechnungshof-deutschland-lebt-ueber-seine-verhaeltnisse,Ux4dddJ",
+    "https://www.tagesschau.de/inland/innenpolitik/bundesrechnungshof-gutachten-etat-2026-100.html",
+    "https://www.tagesschau.de/inland/innenpolitik/bundesrechnungshof-abwehrschirm-103.html",
+    "https://www.zdfheute.de/politik/deutschland/haushalt-2026-einigung-deutschland-100.html"
+  ],
+  "actions_taken": [
+    "Cloned repo mikelninh/pmm-mcp to /tmp/moneyflow-watch/pmm",
+    "Checked out new branch agent/money-flow-2026-09-03",
+    "Researched Bundesrechnungshof latest findings via web_search + web_extract",
+    "Researched Bundeshaushalt 2026 news via web_search + web_extract",
+    "Wrote citizen-readable digest: agent-digests/money-flow-2026-09-03.md (bilingual DE+EN)",
+    "Wrote machine-parseable log: agent-logs/money-flow-2026-09-03.json",
+    "Ready for git commit + push + PR open (manual step follows)"
+  ],
+  "repo": "pmm-mcp",
+  "branch": "agent/money-flow-2026-09-03",
+  "pmm_tool_mapping": {
+    "get_budget": [
+      "year=2026, item=total_debt",
+      "year=2026, item=interest_payments",
+      "year=2026, ministry=BMAS, item=personnel",
+      "year=2026, item=sonderevmoegen_total"
+    ],
+    "anomaly_heuristics": [
+      "debt_spiral",
+      "interest_rate_trap",
+      "investment_decline",
+      "off_budget_funding"
+    ]
+  }
+}
