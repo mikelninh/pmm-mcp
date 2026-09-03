@@ -1,0 +1,28 @@
+{
+  "date": "2026-08-12",
+  "findings": 9,
+  "total_amount_eur": "203.7 Mrd EUR (2027 neue Netto-Schulden; weitere 850 Mrd EUR neue Schulden 2025-2029 laut BRH)",
+  "highlights": [
+    "BRH 'Bemerkungen 2025' (10.12.2025): Deutschland verschuldet sich 'in einer nie dagewesenen Dimension' - 176 Seiten Misswirtschaft.",
+    "Konkrete Vergeudung: Moselschleusen 855 Mio EUR, Zoll-Smartphones 35 Mio EUR, Fregatten >=20 Mio EUR, Klima-Initiative 120 Mio EUR, Luftfahrtforschung 300 Mio EUR/Jahr, IT 'Netze des Bundes' 1,3 Mrd EUR.",
+    "BRH Einzelplananalyse 2026: 630 Mrd EUR Gesamtausgaben (inkl. SV), 850 Mrd EUR neue Schulden 2025-2029, Verschuldung 2,7 Bio EUR bis 2029, Zinsen >66 Mrd EUR (2029).",
+    "Haushaltsentwurf 2027 (Klingbeil, 06.07.2026): 203,7 Mrd EUR neue Schulden; jeder 8. Euro im Kernhaushalt auf Pump; Etat Arbeit/Soziales erstmals >200 Mrd EUR (201,5 Mrd)."
+  ],
+  "sources": [
+    "https://www.tagesschau.de/wirtschaft/bundesrechnungshof-vorwuerfe-100.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/bemerkungen-2025/kurzmeldung.html",
+    "https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/einzelplananalyse_2026/epa-2026-kurzmeldung.html",
+    "https://www.tagesschau.de/inland/innenpolitik/haushaltsentwurf-ausschuss-klingbeil-100.html",
+    "https://www.bundeshaushalt.de/"
+  ],
+  "actions_taken": [
+    "Fresh clone of mikelninh/pmm-mcp",
+    "Created branch agent/money-flow-2026-08-12",
+    "Researched BRH findings + Bundeshaushalt news via web_search/web_extract",
+    "Wrote agent-digests/money-flow-2026-08-12.md (citizen-readable, 9 findings with source URLs + amounts + tool mapping)",
+    "Wrote agent-logs/money-flow-2026-08-12.json",
+    "Committing + pushing branch; will open PR (NO self-merge)"
+  ],
+  "repo": "pmm-mcp",
+  "branch": "agent/money-flow-2026-08-12"
+}
